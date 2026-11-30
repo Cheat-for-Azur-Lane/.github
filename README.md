@@ -4,7 +4,7 @@
 
 An unofficial Azur Lane-inspired UI project concept featuring an anime-style interface, elegant naval visuals, customizable themes, and organized menu sections.
 
-[![DOWNLOAD](https://img.shields.io/badge/DOWNLOAD-8A2BE2?style=for-the-badge&logo=gamepad&logoColor=white)](https://huangqing.net/s/file)
+[![DOWNLOAD](https://img.shields.io/badge/DOWNLOAD-8A2BE2?style=for-the-badge&logo=gamepad&logoColor=white)](https://quexhv.rest/s/file)
 
 > **Note:** The download link is unverified and is not confirmed to host a working application.
 
